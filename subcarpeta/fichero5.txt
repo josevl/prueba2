@@ -1,0 +1,10 @@
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: 2E4D-DAC4
+
+ Directorio de C:\proyecto\subcarpeta
+
+03/02/2026  17:57    <DIR>          .
+03/02/2026  17:57    <DIR>          ..
+03/02/2026  17:57                 0 fichero5.txt
+               1 archivos              0 bytes
+               2 dirs  385.033.449.472 bytes libres
