@@ -1,0 +1,13 @@
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: 2E4D-DAC4
+
+ Directorio de C:\proyecto
+
+03/02/2026  17:04    <DIR>          .
+03/02/2026  16:56                30 .gitignore
+03/02/2026  16:49               742 fichero3.txt
+03/02/2026  17:04                 0 fichero4.txt
+03/02/2026  16:36               323 fichero_nuevo.txt
+03/02/2026  16:56               466 traza.log
+               5 archivos          1.561 bytes
+               1 dirs  385.521.295.360 bytes libres
