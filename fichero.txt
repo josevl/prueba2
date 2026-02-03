@@ -1,0 +1,9 @@
+ El volumen de la unidad C no tiene etiqueta.asdfasdf
+ El n£mero de serie del volumen es: 2E4D-DAC4
+
+ Directorio de C:\proyecto
+
+03/02/2026  16:12    <DIR>          .
+03/02/2026  16:12                 0 fichero.txt
+               1 archivos              0 bytes
+               1 dirs  385.512.955.904 bytes libres
